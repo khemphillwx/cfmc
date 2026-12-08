@@ -1,8 +1,16 @@
 {
   "channelId": "UCGlaq1JAKKEkItED4wSj0Yw",
   "playlistId": "PLN4ec_iMN-G0",
-  "generatedAt": "2026-11-30T23:58:05.855Z",
+  "generatedAt": "2026-12-08T00:24:47.894Z",
   "videos": [
+    {
+      "id": "0FwL0_rZUM8",
+      "title": "\"What Are You Waiting For?\" Romans 12:9-8 (CEB), Rev. Travis Sneed",
+      "description": "",
+      "published": "",
+      "thumbnail": "https://i.ytimg.com/vi/0FwL0_rZUM8/maxresdefault.jpg",
+      "durationSeconds": null
+    },
     {
       "id": "sZiINgO1JAo",
       "title": "\"An Enduring Hope\" Isaiah 9:2-7 (CEB), Rev. Travis Sneed",
@@ -17,14 +25,6 @@
       "description": "",
       "published": "",
       "thumbnail": "https://i.ytimg.com/vi/Q8Kk_6pjkIY/maxresdefault.jpg",
-      "durationSeconds": null
-    },
-    {
-      "id": "E6iKJjvCl2Y",
-      "title": "\"Judgement & Hell: Should We Be Afraid?\" Matthew 25:31-46 (CEB), Rev. Travis Sneed",
-      "description": "",
-      "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/E6iKJjvCl2Y/maxresdefault.jpg",
       "durationSeconds": null
     }
   ]
